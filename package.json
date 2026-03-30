@@ -1,0 +1,12 @@
+{
+  "name": "food-ordering",
+  "version": "1.0.0",
+  "description": "Система замовлення їжі — Hexagonal Architecture",
+  "main": "src/api/index.js",
+  "scripts": {
+    "start": "node src/api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
